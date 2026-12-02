@@ -1,2 +1,13 @@
-# catarena-downloads
-CatArena — playtest downloads and official project page.
+# CatArena
+
+Публичная страница проекта и тестовые сборки для Windows и macOS.
+
+Сайт: https://igorekmakarek.github.io/catarena-downloads/
+
+Архивы игры размещены в Releases. Исходный код игры в этот репозиторий не входит.
+
+Текущая версия предназначена для тестирования. Бои5×5 пока локальные с ботами; сетевой бой ещё в работе.
+
+Статический сайт без зависимостей: HTML, CSS, JavaScript. GitHub Pages публикует корень ветки main. Для следующей версии обновите ссылки и release.json после загрузки архивов в новый Release. Новая сборка игры при обновлении страницы не требуется.
+
+Материалы и персонажи CatArena принадлежат автору проекта.

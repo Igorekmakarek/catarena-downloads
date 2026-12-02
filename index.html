@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c2a">
+<meta name="description" content="CatArena — коты, магия и бои за контрольные точки. Скачайте тестовую версию для Windows или macOS.">
+<meta property="og:title" content="CatArena — когти, магия, твоя арена">
+<meta property="og:description" content="Тестовая версия для Windows и macOS. Выбирай кота и осваивай арену.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://igorekmakarek.github.io/catarena-downloads/assets/hero.webp">
+<title>CatArena · скачать игру</title>
+<link rel="icon" href="assets/paw.svg" type="image/svg+xml">
+<link rel="preload" href="assets/GNF.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#download">К скачиванию</a>
+<header class="header wrap"><a class="brand" href="#top" aria-label="CatArena, главная"><img src="assets/paw.svg" alt="" width="32" height="32">CatArena</a><nav aria-label="Навигация"><a href="#worlds">Арены</a><a href="#download">Скачать</a><button type="button" class="share" id="share">Поделиться</button></nav></header>
+<main>
+<section class="hero" id="top" aria-labelledby="hero-title">
+ <div class="hero-shade"></div>
+ <div class="hero-copy"><p class="eyebrow">Ранняя тестовая версия</p><h1 id="hero-title">Когти. Магия.<br><span>Твоя арена.</span></h1><p class="intro">Выбирай своего кота.<br>Осваивай стены. Сражайся за точки.</p><a class="button primary" href="#download">Скачать игру</a><p class="hero-note">Windows и macOS · бесплатно</p></div>
+ <img class="hero-cat" src="assets/gunsmith.webp" alt="Кот-оружейник в кожаной куртке с двумя пистолетами" width="620" height="650" fetchpriority="high">
+</section>
+<section class="worlds wrap" id="worlds" aria-labelledby="worlds-title">
+ <div class="section-top"><p class="eyebrow">У каждой арены свой характер</p><h2 id="worlds-title">Выбери своё поле боя</h2><p>Быстрый маршрут нужно заслужить.<br>Цепляйся за стены и меняй высоту боя.</p></div>
+ <div class="orbs"><figure><div class="orb"><img src="assets/sky.webp" alt="Обсерватория и многоуровневые мосты Небесных садов" width="600" height="600" loading="lazy"></div><figcaption><h3>Небесные сады</h3><p>Высокие мосты и зал обсерватории.</p></figcaption></figure><figure><div class="orb purple"><img src="assets/mushroom.webp" alt="Светящиеся грибы и большой грибной дом" width="600" height="600" loading="lazy"></div><figcaption><h3>Светогрибье</h3><p>Сияющие корни и сражения внутри гриба.</p></figcaption></figure><figure><div class="orb blue"><img src="assets/glacier.webp" alt="Ледяные пещеры, залы и вертикальные проходы Ледника" width="600" height="600" loading="lazy"></div><figcaption><h3>Ледник</h3><p>Снежные склоны и подъёмы по стенам.</p></figcaption></figure></div>
+</section>
+<section class="download-section" id="download" aria-labelledby="download-title"><div class="wrap">
+ <div class="section-top"><p class="eyebrow">2 декабря 2026 · playtest</p><h2 id="download-title">Пора на арену</h2><p>Скачай архив для своей системы и распакуй его целиком.</p></div>
+ <div class="downloads"><article class="download-card" id="windows-card"><span class="platform-icon" aria-hidden="true">▦</span><h3>Windows</h3><p class="architecture">64-bit · 732 МБ</p><a class="button primary download-link" data-platform="windows" href="https://github.com/Igorekmakarek/catarena-downloads/releases/download/playtest-2026-12-02/CatArena-Windows.zip">Скачать для Windows</a><p class="install">Запусти CatArena.exe из распакованной папки. Оставь остальные файлы рядом с ним.</p></article><article class="download-card" id="macos-card"><span class="platform-icon" aria-hidden="true">⌘</span><h3>macOS</h3><p class="architecture">Apple Silicon и Intel · 789 МБ</p><a class="button primary download-link" data-platform="macos" href="https://github.com/Igorekmakarek/catarena-downloads/releases/download/playtest-2026-12-02/CatArena-macOS.zip">Скачать для macOS</a><p class="install">Распакуй архив, перенеси CatArena.app в «Программы» и открой приложение.</p></article></div>
+ <div class="release-links"><a href="https://github.com/Igorekmakarek/catarena-downloads/releases/tag/playtest-2026-12-02">О версии</a><span aria-hidden="true">·</span><a href="https://github.com/Igorekmakarek/catarena-downloads/releases/download/playtest-2026-12-02/SHA256SUMS.txt">Контрольные суммы</a></div>
+ <aside class="network-note" aria-labelledby="network-title"><div class="note-icon" aria-hidden="true">i</div><div><h3 id="network-title">А можно вместе?</h3><p>Лобби и общий социальный мир имеют сетевую основу. <strong>Бои 5×5 в этой версии пока проходят локально, с ботами.</strong> Синхронизация совместного боя ещё в работе.</p></div></aside>
+</div></section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#top">CatArena</a><p>Коты с характером. Мир в разработке.</p><a href="https://github.com/Igorekmakarek/catarena-downloads">GitHub</a></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body></html>
